@@ -36,7 +36,6 @@
 |---|---|---|
 | [**multiprecision-mips**](https://github.com/kazakas99/multiprecision-mips) | 128-bit unsigned integer addition & subtraction with manual carry/borrow propagation | MIPS Assembly, MARS |
 | **java-chat** *(coming soon)* | Multi-threaded client–server chat with rooms, private messages and file persistence | Java, Sockets, Threads, Swing/JavaFX |
-| **your-own-project** *(coming soon)* | One line about the problem it solves | … |
 
 ---
 
