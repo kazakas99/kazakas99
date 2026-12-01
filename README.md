@@ -1,48 +1,20 @@
-<h1 align="center">Hi, I'm Edvin 👋</h1>
-<p align="center">
-  Computer Science student at <b>Vilnius University (MIF)</b> · Vilnius, Lithuania<br/>
-  Interested in backend, systems and low-level programming
-</p>
+<h1 align="center">Hi, I'm Edvin 👋</h1> <p align="center"> Computer Science student at <b>Vilnius University (MIF)</b> · Vilnius, Lithuania<br/> Interested in backend, systems and low-level programming </p>
+🛠️ Tech stack
 
----
+Languages
 
-### 🛠️ Tech stack
+<p> <img src="https://skillicons.dev/icons?i=java,py,c,js,html,css&perline=8" alt="Java, Python, C, JavaScript, HTML, CSS" /> </p>
 
-**Languages**
+Frameworks, libraries & tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,py,c,js,html,css&perline=8" alt="Java, Python, C, JavaScript, HTML, CSS" />
-</p>
+<p> <img src="https://skillicons.dev/icons?i=react,git,github,vscode,linux&perline=8" alt="React, Git, GitHub, VS Code, Linux" /> </p>
 
-**Frameworks, libraries & tools**
+Also
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,git,github,vscode,linux&perline=8" alt="React, Git, GitHub, VS Code, Linux" />
-</p>
-
-**Also**
-
-<p>
-  <img src="https://img.shields.io/badge/Assembly-x86%20%2F%20MIPS-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly x86 / MIPS" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Java%20Swing%20%2F%20Sockets%20%2F%20Threads-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Swing, Sockets, Threads" />
-</p>
-
----
-
-### 🚀 Projects
-
-| Project | What it is | Tech |
-|---|---|---|
-| [**multiprecision-mips**](https://github.com/kazakas99/multiprecision-mips) | 128-bit unsigned integer addition & subtraction with manual carry/borrow propagation | MIPS Assembly, MARS |
-| **java-chat** *(coming soon)* | Multi-threaded client–server chat with rooms, private messages and file persistence | Java, Sockets, Threads, Swing/JavaFX |
-
----
-
-
-### 📫 Contact
-
-<p>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<p> <img src="https://img.shields.io/badge/Assembly-x86%20%2F%20MIPS-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly x86 / MIPS" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/JavaFX-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX" /> <img src="https://img.shields.io/badge/Java%20Swing%20%2F%20Sockets%20%2F%20Threads-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Swing, Sockets, Threads" /> </p>
+🚀 Projects
+Project	What it is	Tech
+multiprecision-mips	128-bit unsigned integer addition & subtraction with manual carry/borrow propagation	MIPS Assembly, MARS
+java-chat (coming soon)	Multi-threaded client–server chat with rooms, private messages and file persistence	Java, Sockets, Threads, Swing/JavaFX
+📫 Contact
+<p> <a href="https://www.linkedin.com/in/edvin-katenel-373949344/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:edvin.katenel@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> </p>
