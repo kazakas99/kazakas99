@@ -39,12 +39,6 @@
 
 ---
 
-### 📊 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kazakas99&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kazakas99&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
 
 ---
 
