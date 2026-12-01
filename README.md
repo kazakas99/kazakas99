@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Edvin 👋</h1>
 <p align="center">
   Computer Science student at <b>Vilnius University (MIF)</b> · Vilnius, Lithuania<br/>
-  Interested in backend, systems and low-level programming · Looking for a <b>summer 2027 internship</b>
+  Interested in backend, systems and low-level programming
 </p>
 
 ---
